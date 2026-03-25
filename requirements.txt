@@ -1,0 +1,10 @@
+google-cloud-bigquery
+google-cloud-storage
+requests
+pandas
+python-dotenv
+apache-airflow
+pyspark
+chronos-forecasting
+transformers
+torch
